@@ -258,7 +258,7 @@ jobs:
       - name: "Update PR ${{ steps.findPR.outputs.number }}"
         id: plan-pr
         if: steps.plan-md.outcome == 'success' && steps.findPR.outputs.number
-        uses: marocchino/sticky-pull-request-comment@70d2764d1a7d5d9560b100cbea0077fc8f633987 # v3
+        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v4.0.0
         with:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
           number: ${{ steps.findPR.outputs.number }}
