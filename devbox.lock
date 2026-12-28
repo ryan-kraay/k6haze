@@ -205,51 +205,41 @@
         }
       }
     },
-    "hubble@1.19.4": {
-      "last_modified": "2026-06-08T15:01:26Z",
-      "resolved": "github:NixOS/nixpkgs/8c3cede7ddc26bd659d2d383b5610efbd2c7a16e#hubble",
+    "hubble@1.20.6": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#hubble",
       "source": "devbox-search",
-      "version": "1.19.4",
+      "version": "1.20.6",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/p76yf3jlp7qbxvv6b7kvva8fhz7hani0-hubble-1.19.4",
+              "path": "/nix/store/z3h1pzrqf6dfc6z1ca77fwcggyillfac-hubble-1.20.6",
               "default": true
             }
           ],
-          "store_path": "/nix/store/p76yf3jlp7qbxvv6b7kvva8fhz7hani0-hubble-1.19.4"
+          "store_path": "/nix/store/z3h1pzrqf6dfc6z1ca77fwcggyillfac-hubble-1.20.6"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/a1hfz9gcml7513l0g2rjzdsiry72y78i-hubble-1.19.4",
+              "path": "/nix/store/4ycqym5frdiqap9djh86fy18gd01gjfc-hubble-1.20.6",
               "default": true
             }
           ],
-          "store_path": "/nix/store/a1hfz9gcml7513l0g2rjzdsiry72y78i-hubble-1.19.4"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/bfcf4js9nyib0fmgwv4fn0lmm4zf3qm8-hubble-1.19.4",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/bfcf4js9nyib0fmgwv4fn0lmm4zf3qm8-hubble-1.19.4"
+          "store_path": "/nix/store/4ycqym5frdiqap9djh86fy18gd01gjfc-hubble-1.20.6"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/fk7vlhky0035ypkfbr2pcf7y71xh34j4-hubble-1.19.4",
+              "path": "/nix/store/m0szg0fwr19c1afak5a5c5knxhfrg3il-hubble-1.20.6",
               "default": true
             }
           ],
-          "store_path": "/nix/store/fk7vlhky0035ypkfbr2pcf7y71xh34j4-hubble-1.19.4"
+          "store_path": "/nix/store/m0szg0fwr19c1afak5a5c5knxhfrg3il-hubble-1.20.6"
         }
       }
     },
