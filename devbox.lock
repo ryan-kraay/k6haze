@@ -125,41 +125,41 @@
         }
       }
     },
-    "fluxcd@2.9.2": {
-      "last_modified": "2026-07-23T05:10:05Z",
-      "resolved": "github:NixOS/nixpkgs/7525d999cd850b9a488817abc89c75dc733acf17#fluxcd",
+    "fluxcd@2.10.2": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#fluxcd",
       "source": "devbox-search",
-      "version": "2.9.2",
+      "version": "2.10.2",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/qqas2is58na0ypv98y1r43r359qz6kj1-fluxcd-2.9.2",
+              "path": "/nix/store/7xl8mlw5k2bm469yiyj8fah7xxd3lmif-fluxcd-2.10.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/qqas2is58na0ypv98y1r43r359qz6kj1-fluxcd-2.9.2"
+          "store_path": "/nix/store/7xl8mlw5k2bm469yiyj8fah7xxd3lmif-fluxcd-2.10.2"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/7hdhyd4y80r1mipxfwr3p4l8n92wdmx5-fluxcd-2.9.2",
+              "path": "/nix/store/g1y54xr2yqgmm4j2j4m97qfscdsryh8x-fluxcd-2.10.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/7hdhyd4y80r1mipxfwr3p4l8n92wdmx5-fluxcd-2.9.2"
+          "store_path": "/nix/store/g1y54xr2yqgmm4j2j4m97qfscdsryh8x-fluxcd-2.10.2"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/fal5zf1j4rhnnc96wbrqxc1xb4iz77ad-fluxcd-2.9.2",
+              "path": "/nix/store/v94b5j8afyrdv0zh878xrralkwczjxim-fluxcd-2.10.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/fal5zf1j4rhnnc96wbrqxc1xb4iz77ad-fluxcd-2.9.2"
+          "store_path": "/nix/store/v94b5j8afyrdv0zh878xrralkwczjxim-fluxcd-2.10.2"
         }
       }
     },
